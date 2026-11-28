@@ -7,8 +7,13 @@ if (!$ids || count($ids) > 100 || !validCid($cid)) { errorImage('error_code'); e
 $images = [];
 foreach ($ids as $id) {
     $image = findImage($catalog, $id);
-    if (!$image) { errorImage('error_code'); exit; }
-    $images[] = $image;
+    if ($image) {
+        $images[] = $image;
+    }
+}
+if (!$images) {
+    errorImage('error_code');
+    exit;
 }
 // Randomize once, then try each selected banner at most once.
 for ($i = count($images) - 1; $i > 0; $i--) {
