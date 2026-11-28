@@ -1,5 +1,5 @@
 .git_pull.sh
-db_conn.php
-.idea/*
+.idea/
 phpmyadmin
-
+data/logs/*.log
+data/cache/

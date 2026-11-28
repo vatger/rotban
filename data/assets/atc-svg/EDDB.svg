@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="#ea5763" stroke="#ea5763"
+     stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>Berlin Brandenburg control tower</title>
+  <polyline fill="none" stroke="#ea5763" points="30,3 30,7"/>
+  <polygon stroke="none" fill="#ea5763" points="11,10 15,8 37,8 42,12 11,12"/>
+  <polygon stroke="none" fill="#9ebbe0" points="12,13 41,13 38,19 15,19"/>
+  <polygon stroke="none" fill="#ea5763" points="14,20 39,20 37,24 15,24"/>
+  <polygon stroke="none" fill="#f0f1f3" points="15,25 22,25 22,44 15,44"/>
+  <polyline fill="none" stroke="#9ebbe0" points="30,25 22,34"/>
+  <polyline fill="none" stroke="#9ebbe0" points="37,25 22,39"/>
+  <polyline fill="none" stroke="#f0f1f3" points="12,44 35,44"/>
+</svg>
